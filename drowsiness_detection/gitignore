@@ -1,0 +1,45 @@
+# Raspberry Pi drowsiness detection
+# Python virtual environments and caches
+venv/
+.venv/
+venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# External ONNX Face Mesh code and downloaded weights.
+# Re-clone from https://github.com/yakhyo/mediapipe-face-mesh-onnx
+# then download the two matching ONNX models into its weights/ directory.
+face_mesh_onnx/
+*.onnx
+*.task
+*.dat
+
+# Local camera captures, recordings, and inference outputs
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.h264
+captures/
+recordings/
+output/
+outputs/
+runs/
+screenshots/
+
+# Logs and local settings
+*.log
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+*.swp
+*~

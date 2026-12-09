@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+
+# Virtual environments
+venv/
+venv_*/
+.venv/
+env/
+env_*/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.pid
+*.bak
+*.backup
+
+# Generated application output
+runs/
+outputs/
+output/
+results/
+captures/
+recordings/
+camera_test_output/
+test_output/
+
+# Python source build directory, not needed in deployment
+/Python-3.11.16/
+
+# Compiled build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
+
+# Local secrets and configuration
+.env
+.env.*
+*.secret
+config.local.*
+secrets.*
+
+# Keep required application assets:
+# .pt, .onnx, .bin, .param, .task, .ncnn model folders,
+# face-mesh weights and project-specific model directories.
+venv~*/
